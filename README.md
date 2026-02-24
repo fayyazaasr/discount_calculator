@@ -1,6 +1,6 @@
 # discount_calculator
 
-
+![preview](images/Screenshot%202026-02-24%20234914.png)
 
 Objective
 
